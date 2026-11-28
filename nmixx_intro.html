@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>認識 NMIXX：重新定義 K-pop 實力的六邊形女團</title>
+<style>
+  :root {
+    --bg: #090d16;
+    --card: #111827;
+    --accent: #38bdf8;
+    --accent2: #818cf8;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif; }
+  body { background: radial-gradient(circle at top right, #1e1b4b, var(--bg)); color: var(--text); overflow: hidden; height: 100vh; display: flex; flex-direction: column; }
+  .slide-container { flex: 1; display: flex; align-items: center; justify-content: center; padding: 1.5rem; }
+  .slide { display: none; background: rgba(17, 24, 39, 0.92); backdrop-filter: blur(10px); width: 100%; max-width: 960px; min-height: 550px; border-radius: 20px; padding: 2.8rem; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.7); border: 1px solid rgba(56, 189, 248, 0.25); flex-direction: column; justify-content: center; animation: fadeIn 0.35s ease; }
+  .slide.active { display: flex; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  h1 { font-size: 3rem; background: linear-gradient(to right, #38bdf8, #a5b4fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem; }
+  h2 { font-size: 1.9rem; color: var(--accent); margin-bottom: 1.2rem; border-bottom: 1px solid #1e293b; padding-bottom: 0.6rem; }
+  p, li { font-size: 1.15rem; line-height: 1.65; color: #e2e8f0; margin-bottom: 0.7rem; }
+  ul { margin-left: 1.4rem; }
+  .tag { display: inline-block; background: rgba(56, 189, 248, 0.15); color: var(--accent); padding: 0.3rem 0.9rem; border-radius: 999px; font-size: 0.85rem; font-weight: bold; margin-bottom: 1rem; width: fit-content; letter-spacing: 0.5px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 0.8rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 0.8rem; }
+  .box { background: rgba(15, 23, 42, 0.85); padding: 1.2rem; border-radius: 12px; border-left: 4px solid var(--accent); }
+  .box h3 { color: var(--accent); margin-bottom: 0.4rem; font-size: 1.15rem; }
+  .box p { font-size: 1rem; margin-bottom: 0; color: #cbd5e1; }
+  .member-card { background: rgba(15, 23, 42, 0.9); padding: 1rem; border-radius: 12px; border: 1px solid #1e293b; }
+  .member-card h3 { color: #7dd3fc; font-size: 1.15rem; margin-bottom: 0.3rem; }
+  .member-card .role { font-size: 0.85rem; color: #818cf8; font-weight: bold; margin-bottom: 0.4rem; display: block; }
+  .member-card p { font-size: 0.95rem; line-height: 1.5; margin-bottom: 0; color: #cbd5e1; }
+  .controls { display: flex; justify-content: space-between; align-items: center; padding: 1rem 3rem; background: rgba(2, 6, 23, 0.9); border-top: 1px solid #1e293b; }
+  button { background: linear-gradient(135deg, #0284c7, #4f46e5); color: white; border: none; padding: 0.6rem 1.5rem; border-radius: 8px; font-size: 1rem; font-weight: bold; cursor: pointer; transition: 0.2s; }
+  button:hover { opacity: 0.9; transform: scale(1.02); }
+  button:disabled { background: #1e293b; color: #475569; cursor: not-allowed; transform: none; }
+  .progress { color: var(--muted); font-size: 0.95rem; }
+  .highlight { color: #38bdf8; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<div class="slide-container">
+  <!-- Slide 1: 封面 -->
+  <div class="slide active">
+    <span class="tag">K-POP 實力派女團入門指南</span>
+    <h1>認識 NMIXX (엔믹스)</h1>
+    <p style="font-size: 1.4rem; color: #cbd5e1;">用獨創「MIXX POP」與天花板級現場唱功，打破框架的六人女團</p>
+    <p style="margin-top: 2rem; font-size: 0.95rem; color: var(--muted);">資料來源：LLM Wiki 知識庫（整合維基百科、NME 專訪、樂評與世界觀設定）｜按鍵盤 ← → 鍵換頁</p>
+  </div>
+
+  <!-- Slide 2: 基本介紹 -->
+  <div class="slide">
+    <span class="tag">01 / 團體檔案</span>
+    <h2>NMIXX 是誰？團名有什麼含意？</h2>
+    <p>韓國 <span class="highlight">JYP 娛樂</span> 於 2022 年 2 月 22 日推出的六人女子團體，以「全能實力」與「實驗性音樂」在四代女團中獨樹一幟。</p>
+    <div class="grid-2">
+      <div class="box">
+        <h3>🔠 團名由來：N + MIX</h3>
+        <p><strong>N</strong> 代表現在 (Now)、全新 (New)、下一個 (Next) 與未知數 n；<strong>MIX</strong> 象徵多樣魅力，合起來寓意「新時代的最佳團體」。</p>
+      </div>
+      <div class="box" style="border-left-color: var(--accent2);">
+        <h3 style="color: #a5b4fc;">🐳 官方粉絲名：NSWER</h3>
+        <p>與「Answer（答案）」同音，也是東南西北路線的縮寫，象徵與粉絲一起在未知旅程中找到正確方向（應援棒裡有一隻小鯨魚！）。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 3: 音樂特色 -->
+  <div class="slide">
+    <span class="tag">02 / 獨創曲風</span>
+    <h2>什麼是招牌的「MIXX POP」？</h2>
+    <p>一般流行歌從頭到尾曲風一致，但 NMIXX 獨創的 <span class="highlight">MIXX POP</span>，是<strong>在一首歌裡直接把兩種以上完全不同風格的音樂拼在一起</strong>！</p>
+    <ul>
+      <li><strong>刻意保留「轉折點 (Change Up)」：</strong>歌曲進行到一半，節奏與曲風會突然急轉彎，帶來強烈的聽覺衝擊（例如出道曲〈O.O〉）。</li>
+      <li><strong>從兩極評價到橫掃榜單：</strong>早期因為曲風太前衛而評價兩極，但隨著音樂打磨成熟，2025 年首張正規專輯〈Blue Valentine〉成功奪下韓國音源榜冠軍！</li>
+      <li><strong>全員參與創作：</strong>到了 2026 年《Strange Muse》專輯，六位成員全都加入了詞曲創作行列，展現音樂自主權。</li>
+    </ul>
+  </div>
+
+  <!-- Slide 4: 現場唱功 -->
+  <div class="slide">
+    <span class="tag">03 / 怪物級實力</span>
+    <h2>重新定義 K-pop 的現場唱功</h2>
+    <p>因為一首歌裡要無預警切換好幾種曲風與音域，每位成員都練就了極為紮實的現場演唱功力，被外媒譽為「歌唱實力派 (Vocal Powerhouses)」。</p>
+    <div class="box" style="margin-top: 1rem;">
+      <h3>🎙️ 傳奇里程碑：美國 NPR《Tiny Desk》一鏡到底</h3>
+      <p>2025 年 1 月，NMIXX 成為<strong>史上第一組登上美國 NPR Music 主頻道</strong>的 K-pop 女團。她們在<strong>沒有佩戴監聽耳機、完全零修音後製</strong>的情況下，一口氣全開麥唱完 26 分鐘，驚豔全球樂迷。</p>
+    </div>
+  </div>
+
+  <!-- Slide 5: 成員介紹 -->
+  <div class="slide">
+    <span class="tag">04 / 六位成員</span>
+    <h2>沒有短板的「六邊形戰士」陣容</h2>
+    <div class="grid-3">
+      <div class="member-card">
+        <h3>Lily (朴珍)</h3>
+        <span class="role">韓澳混血主唱</span>
+        <p>擁有極具穿透力的爆發性高音，私下陽光外向、愛看書與電影。</p>
+      </div>
+      <div class="member-card">
+        <h3>Haewon (吳海嫄)</h3>
+        <span class="role">全能隊長 / 搞笑擔當</span>
+        <p>唱跳俱佳的 ACE，同時擁有超強綜藝感，是團隊的氣氛製造機。</p>
+      </div>
+      <div class="member-card">
+        <h3>Sullyoon (薛侖娥)</h3>
+        <span class="role">門面 / 實力主唱</span>
+        <p>擁有小鹿般的初戀臉蛋與反差超強唱功，私下愛烘焙與睡覺。</p>
+      </div>
+      <div class="member-card">
+        <h3>Bae (裴真率)</h3>
+        <span class="role">魅力低音 / 活力擔當</span>
+        <p>擁有獨特沙啞低音域，性格開朗活潑，很會畫可愛小插畫。</p>
+      </div>
+      <div class="member-card">
+        <h3>Jiwoo (金智友)</h3>
+        <span class="role">主 Rapper / 舞擔</span>
+        <p>舞台跳舞爆發力十足，私下卻是討厭吃蔬菜的可愛愛哭包。</p>
+      </div>
+      <div class="member-card">
+        <h3>Kyujin (張圭珍)</h3>
+        <span class="role">全能忙內 (年紀最小)</span>
+        <p>唱歌、跳舞、Rap 樣樣精通，舞台表情與掌控力極強。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 6: 世界觀與總結 -->
+  <div class="slide">
+    <span class="tag">05 / 宏大世界觀</span>
+    <h2>航向理想烏托邦：MIXXTOPIA</h2>
+    <p>NMIXX 的每張專輯都串聯成一部冒險故事：</p>
+    <ul>
+      <li><strong>打破現實束縛：</strong>六位女孩為了逃離枯燥、充滿規則的現實世界（FIELD），搭乘船隻踏上未知航程。</li>
+      <li><strong>克服誘惑與分裂：</strong>途中曾被虛假的綠色糖果屋（Sweet Oasis）迷惑，也曾面臨船隻毀壞與彼此爭吵。</li>
+      <li><strong>抵達 MIXXTOPIA：</strong>最終她們發現，只要彼此信任、不放棄真實的自我，內心的情感能量就能帶領大家抵達萬物共存的理想世界。</li>
+    </ul>
+  </div>
+</div>
+
+<div class="controls">
+  <button id="prevBtn" onclick="changeSlide(-1)">← 上一頁</button>
+  <span class="progress" id="progress">1 / 6</span>
+  <button id="nextBtn" onclick="changeSlide(1)">下一頁 →</button>
+</div>
+
+<script>
+  let current = 0;
+  const slides = document.querySelectorAll('.slide');
+  const progress = document.getElementById('progress');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+
+  function updateUI() {
+    slides.forEach((s, i) => s.classList.toggle('active', i === current));
+    progress.textContent = `${current + 1} / ${slides.length}`;
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === slides.length - 1;
+  }
+
+  function changeSlide(dir) {
+    current = Math.max(0, Math.min(slides.length - 1, current + dir));
+    updateUI();
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ') changeSlide(1);
+    if (e.key === 'ArrowLeft') changeSlide(-1);
+  });
+
+  updateUI();
+</script>
+</body>
+</html>
